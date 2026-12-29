@@ -7,7 +7,9 @@ authors = [
     { name = "Yura-25" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "pydantic>=2.14.4",
+]
 license = "MIT"
 license-files = ["LICENSE"]
 

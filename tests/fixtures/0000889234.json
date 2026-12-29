@@ -1,0 +1,235 @@
+{
+  "odpis": {
+    "rodzaj": "Aktualny",
+    "naglowekA": {
+      "rejestr": "RejP",
+      "numerKRS": "0000889234",
+      "dataCzasOdpisu": "29.12.2026 14:36:41",
+      "stanZDnia": "22.12.2026",
+      "dataRejestracjiWKRS": "16.03.2021",
+      "numerOstatniegoWpisu": 16,
+      "dataOstatniegoWpisu": "22.12.2026",
+      "sygnaturaAktSprawyDotyczacejOstatniegoWpisu": "TO.VII NS-REJ.KRS/10666/26/965",
+      "oznaczenieSaduDokonujacegoOstatniegoWpisu": "SĄD REJONOWY W TORUNIU, VII WYDZIAŁ GOSPODARCZY KRAJOWEGO REJESTRU SĄDOWEGO",
+      "stanPozycji": 1
+    },
+    "dane": {
+      "dzial1": {
+        "danePodmiotu": {
+          "formaPrawna": "SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+          "identyfikatory": {
+            "regon": "38843773300000",
+            "nip": "8911634854"
+          },
+          "nazwa": "MEIBEN DEVELOPMENT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ W LIKWIDACJI",
+          "daneOWczesniejszejRejestracji": {},
+          "czyProwadziDzialalnoscZInnymiPodmiotami": false,
+          "czyPosiadaStatusOPP": false
+        },
+        "siedzibaIAdres": {
+          "siedziba": {
+            "kraj": "POLSKA",
+            "wojewodztwo": "KUJAWSKO-POMORSKIE",
+            "powiat": "ALEKSANDROWSKI",
+            "gmina": "ALEKSANDRÓW KUJAWSKI",
+            "miejscowosc": "ALEKSANDRÓW KUJAWSKI"
+          },
+          "adres": {
+            "ulica": "UL. JULIANA TUWIMA",
+            "nrDomu": "17",
+            "miejscowosc": "ALEKSANDRÓW KUJAWSKI",
+            "kodPocztowy": "87-700",
+            "poczta": "ALEKSANDRÓW KUJAWSKI",
+            "kraj": "POLSKA"
+          }
+        },
+        "umowaStatut": {
+          "informacjaOZawarciuZmianieUmowyStatutu": [
+            {
+              "zawarcieZmianaUmowyStatutu": "12.03.2021 R."
+            }
+          ]
+        },
+        "pozostaleInformacje": {
+          "czasNaJakiUtworzonyZostalPodmiot": "NIEOZNACZONY",
+          "informacjaOLiczbieUdzialow": "WIĘKSZĄ LICZBĘ UDZIAŁÓW"
+        },
+        "wspolnicySpzoo": [
+          {
+            "nazwisko": {
+              "nazwiskoICzlon": "W**"
+            },
+            "imiona": {
+              "imie": "P*********"
+            },
+            "identyfikator": {
+              "pesel": "8**********"
+            },
+            "posiadaneUdzialy": "50 UDZIAŁÓW O ŁĄCZNEJ WARTOŚCI 2500,00 ZŁ",
+            "czyPosiadaCaloscUdzialow": false
+          },
+          {
+            "nazwisko": {
+              "nazwiskoICzlon": "G****"
+            },
+            "imiona": {
+              "imie": "B*********"
+            },
+            "identyfikator": {
+              "pesel": "8**********"
+            },
+            "posiadaneUdzialy": "50 UDZIAŁÓW O ŁĄCZNEJ WARTOŚCI 2500,00 ZŁ",
+            "czyPosiadaCaloscUdzialow": false
+          }
+        ],
+        "kapital": {
+          "wysokoscKapitaluZakladowego": {
+            "wartosc": "5000,00",
+            "waluta": "PLN"
+          },
+          "wniesioneAporty": {
+            "okreslenieWartosciUdzialowObjetychZaAport": [
+              {
+                "wartosc": "5000,00",
+                "waluta": "PLN"
+              }
+            ]
+          }
+        }
+      },
+      "dzial2": {},
+      "dzial3": {
+        "przedmiotDzialalnosci": {
+          "przedmiotPrzewazajacejDzialalnosci": [
+            {
+              "opis": "ROBOTY BUDOWLANE ZWIĄZANE ZE WZNOSZENIEM BUDYNKÓW MIESZKALNYCH I NIEMIESZKALNYCH",
+              "kodDzial": "41",
+              "kodKlasa": "20",
+              "kodPodklasa": "Z"
+            }
+          ],
+          "przedmiotPozostalejDzialalnosci": [
+            {
+              "opis": "REALIZACJA PROJEKTÓW BUDOWLANYCH ZWIĄZANYCH ZE WZNOSZENIEM BUDYNKÓW",
+              "kodDzial": "41",
+              "kodKlasa": "1"
+            },
+            {
+              "opis": "ROBOTY ZWIĄZANE Z BUDOWĄ POZOSTAŁYCH OBIEKTÓW INŻYNIERII LĄDOWEJ I WODNEJ",
+              "kodDzial": "42",
+              "kodKlasa": "9"
+            },
+            {
+              "opis": "ROBOTY ZWIĄZANE Z BUDOWĄ DRÓG I AUTOSTRAD",
+              "kodDzial": "42",
+              "kodKlasa": "11",
+              "kodPodklasa": "Z"
+            },
+            {
+              "opis": "WYKONYWANIE INSTALACJI ELEKTRYCZNYCH, WODNO-KANALIZACYJNYCH I POZOSTAŁYCH INSTALACJI BUDOWLANYCH",
+              "kodDzial": "43",
+              "kodKlasa": "2"
+            },
+            {
+              "opis": "POZOSTAŁE SPECJALISTYCZNE ROBOTY BUDOWLANE",
+              "kodDzial": "43",
+              "kodKlasa": "9"
+            },
+            {
+              "opis": "ROZBIÓRKA I PRZYGOTOWANIE TERENU POD BUDOWĘ",
+              "kodDzial": "43",
+              "kodKlasa": "1"
+            },
+            {
+              "opis": "KUPNO I SPRZEDAŻ NIERUCHOMOŚCI NA WŁASNY RACHUNEK",
+              "kodDzial": "68",
+              "kodKlasa": "1"
+            },
+            {
+              "opis": "TRANSPORT DROGOWY TOWARÓW",
+              "kodDzial": "49",
+              "kodKlasa": "41"
+            }
+          ]
+        },
+        "wzmiankiOZlozonychDokumentach": {
+          "wzmiankaOZlozeniuRocznegoSprawozdaniaFinansowego": [
+            {
+              "dataZlozenia": "27.06.2022",
+              "zaOkresOdDo": "OD 01.01.2021 DO 31.12.2021"
+            },
+            {
+              "dataZlozenia": "08.04.2024",
+              "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023"
+            },
+            {
+              "dataZlozenia": "26.03.2025",
+              "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022"
+            },
+            {
+              "dataZlozenia": "28.03.2025",
+              "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024"
+            },
+            {
+              "dataZlozenia": "30.07.2026",
+              "zaOkresOdDo": "OD 01.01.2025 DO 31.12.2025"
+            }
+          ],
+          "wzmiankaOZlozeniuUchwalyPostanowieniaOZatwierdzeniuRocznegoSprawozdaniaFinansowego": [
+            {
+              "zaOkresOdDo": "OD 01.01.2022 DO 31.12.2022"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2024 DO 31.12.2024"
+            },
+            {
+              "zaOkresOdDo": "OD 16.03.2021 DO 31.12.2021"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2023 DO 31.12.2023"
+            },
+            {
+              "zaOkresOdDo": "OD 01.01.2025 DO 31.12.2025"
+            }
+          ]
+        },
+        "informacjaODniuKonczacymRokObrotowy": {
+          "dzienKonczacyPierwszyRokObrotowy": "31.12.2021"
+        }
+      },
+      "dzial4": {},
+      "dzial5": {},
+      "dzial6": {
+        "likwidacja": [
+          {
+            "otwarcieLikwidacji": "UCHWAŁA NR 1 NADZWYCZAJNEGO ZGROMADZENIA WSPÓLNIKÓW SYNTOS GROUP SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ Z SIEDZIBĄ W ALEKSANDROWIE KUJAWSKIM W SPRAWIE ROZWIĄZANIA SPÓŁKI I OTWARCIA LIKWIDACJI, OBJĘTA AKTEM NOTARIALNYM SPORZĄDZONYM W DNIU 30 WRZEŚNIA 2026 R. PRZEZ NOTARIUSZA KONRADA KUŹMICKIEGO, PROWADZĄCEGO KANCELARIĘ NOTARIALNĄ MAŁGORZATA KUŹMICKA, KONRAD KUŹMICKI – NOTARIUSZE SPÓŁKA CYWILNA W GDYNI PRZY UL. MŚCIWOJA 2/2, REP. A NR 5176/2026. , 30.09.2026",
+            "sposobReprezentacjiPodmiotuPrzezLikwidatorow": "LIKWIDATOR REPREZENTUJE SPÓŁKĘ SAMODZIELNIE",
+            "likwidatorzy": [
+              {
+                "nazwisko": {
+                  "nazwiskoICzlon": "M***"
+                },
+                "imiona": {
+                  "imie": "A*********",
+                  "imieDrugie": "H*****"
+                },
+                "identyfikator": {
+                  "pesel": "9**********"
+                }
+              }
+            ]
+          }
+        ],
+        "rozwiazanieUniewaznienie": {
+          "okreslenieOkolicznosci": "ROZWIĄZANIE",
+          "informacjaORozwiazaniuUniewaznieniu": "UCHWAŁA NR 1 NADZWYCZAJNEGO ZGROMADZENIA WSPÓLNIKÓW MEIBEN DEVELOPMENT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ Z SIEDZIBĄ W ALEKSANDROWIE KUJAWSKIM W SPRAWIE ROZWIĄZANIA SPÓŁKI I OTWARCIA LIKWIDACJI, OBJĘTA AKTEM NOTARIALNYM SPORZĄDZONYM W DNIU 30 WRZEŚNIA 2026 R. PRZEZ NOTARIUSZA KONRADA KUŹMICKIEGO, PROWADZĄCEGO KANCELARIĘ NOTARIALNĄ MAŁGORZATA KUŹMICKA, KONRAD KUŹMICKI - NOTARIUSZE SPÓŁKA CYWILNA W GDYNI PRZY UL. MŚCIWOJA 2/2, REP. A NR 5176/2026. , 30.09.2026"
+        },
+        "zawieszenieWznowienie": [
+          {
+            "dataZawieszenia": "29.08.2026"
+          }
+        ]
+      }
+    }
+  }
+}
